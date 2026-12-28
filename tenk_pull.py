@@ -1,6 +1,6 @@
 from edgar import Company
 
-mcd = Company("MCD")
+mcd = Company("CMG")
 filing =mcd.latest("10-K")
 print(filing)
 
