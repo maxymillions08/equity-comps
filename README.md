@@ -18,4 +18,6 @@ If two restaurant chains have very different margins, is it because one is bette
 
 - Company-owned margin: ~15%
 
+![McDonald's revenue and margins](mcd_margins.png)
+
 These margins explain how MCD is so profitable: its franchises make up more than half of its revenue (61.6%)——specifically from rent and royalties——which generates an 84.2% margin where MCD doesn't have to pay for food and labor.
